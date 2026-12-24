@@ -14,9 +14,9 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@blaxel/core": "0.3.48",
-    "@blaxel/llamaindex": "0.3.48",
-    "@blaxel/telemetry": "0.3.48",
+    "@blaxel/core": "0.3.49",
+    "@blaxel/llamaindex": "0.3.49",
+    "@blaxel/telemetry": "0.3.49",
     "fastify": "^5.4.0"
   },
   "peerDependencies": {
