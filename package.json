@@ -17,7 +17,7 @@
     "@blaxel/core": "0.3.50",
     "@blaxel/llamaindex": "0.3.50",
     "@blaxel/telemetry": "0.3.50",
-    "fastify": "^5.4.0"
+    "fastify": "^5.12.10"
   },
   "peerDependencies": {
     "@llamaindex/core": "*",
@@ -28,7 +28,7 @@
   "devDependencies": {
     "@types/express": "^5.0.3",
     "@types/node": "^24.0.12",
-    "tsx": "^4.20.3",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.3"
   }
 }
