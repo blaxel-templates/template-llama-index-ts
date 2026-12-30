@@ -23,14 +23,14 @@ importers:
   .:
     dependencies:
       '@blaxel/core':
-        specifier: 0.3.51
-        version: 0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
+        specifier: 0.3.52
+        version: 0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
       '@blaxel/llamaindex':
-        specifier: 0.3.51
-        version: 0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(@llamaindex/env@0.1.31)(@modelcontextprotocol/sdk@1.32.1(zod@4.6.6))(@opentelemetry/api@1.9.1)(hono@4.13.13)(tree-sitter@0.22.4)(web-tree-sitter@0.24.7)(ws@8.22.0)(zod@4.6.6)
+        specifier: 0.3.52
+        version: 0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(@llamaindex/env@0.1.31)(@modelcontextprotocol/sdk@1.32.1(zod@4.6.6))(@opentelemetry/api@1.9.1)(hono@4.13.13)(tree-sitter@0.22.4)(web-tree-sitter@0.24.7)(ws@8.22.0)(zod@4.6.6)
       '@blaxel/telemetry':
-        specifier: 0.3.51
-        version: 0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(zod@4.6.6)
+        specifier: 0.3.52
+        version: 0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(zod@4.6.6)
       '@llamaindex/core':
         specifier: '*'
         version: 0.6.23
@@ -129,16 +129,16 @@ packages:
     resolution: {integrity: sha512-v/clNZzZnDxGyvpHMOGpJKVXFAExJzUNAAjaWGdcx8QAcXLGwTaOkw33p5SHAi0YAioK32xB3hWwOekRVfmfKg==}
     engines: {node: '>=20.0.0'}
 
-  '@blaxel/core@0.3.51':
-    resolution: {integrity: sha512-4wTgbXiCD/tA/vEjq7JWq0iwKBs8LqTb+VqMCoTLNqlxB6gdQw7pw8A5LhSWefUC+1MDOYVoYhTS31aB33ha+w==}
+  '@blaxel/core@0.3.52':
+    resolution: {integrity: sha512-3tPjivRp2yh1qK8AohhUjLy+tb4IDuSziNkZEv30ATbDotU/Usf806/lfEFQ3zotCSQ1KIEBJHq472XwaaBsyQ==}
     engines: {node: '>=18'}
 
-  '@blaxel/llamaindex@0.3.51':
-    resolution: {integrity: sha512-4nFyDJYSqFokHviz6jlsVBMx3AoH04Z99c27efMWNtTqKlQ9JHYWchVac9bXxoph77710z86aM7cZ+swSw9NbQ==}
+  '@blaxel/llamaindex@0.3.52':
+    resolution: {integrity: sha512-5+QTwxygTXaVd4ofAQOlWYTRtQ+JNGZRW9XaV6b8cI6fVUUK+5cnz7JuH43r6elLao+/ETXAFKnN8qJt/Kgpfw==}
     engines: {node: '>=18'}
 
-  '@blaxel/telemetry@0.3.51':
-    resolution: {integrity: sha512-MROnIhayVXW5AOaHLHW/ciSqiuNBqU3Ti3tL0o3Lu8+89UacR/POKX+VGeOsfrbmFjwPQv1JWYxm75NvkCyI9Q==}
+  '@blaxel/telemetry@0.3.52':
+    resolution: {integrity: sha512-NKgzDz2l6LlK6mDD1K5iaaksvsHIXvshwgmd5ZgeMZmOneg9S3bNLoCKWV7lIPwxqt8KqpAEk1DdJ/Pi+epE+Q==}
     engines: {node: '>=18'}
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -2046,7 +2046,7 @@ snapshots:
       '@smithy/types': 4.19.0
       tslib: 2.8.1
 
-  '@blaxel/core@0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))':
+  '@blaxel/core@0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))':
     dependencies:
       '@hey-api/client-fetch': 0.10.2(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
       '@modelcontextprotocol/sdk': 1.32.1(zod@4.6.6)
@@ -2072,9 +2072,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@blaxel/llamaindex@0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(@llamaindex/env@0.1.31)(@modelcontextprotocol/sdk@1.32.1(zod@4.6.6))(@opentelemetry/api@1.9.1)(hono@4.13.13)(tree-sitter@0.22.4)(web-tree-sitter@0.24.7)(ws@8.22.0)(zod@4.6.6)':
+  '@blaxel/llamaindex@0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(@llamaindex/env@0.1.31)(@modelcontextprotocol/sdk@1.32.1(zod@4.6.6))(@opentelemetry/api@1.9.1)(hono@4.13.13)(tree-sitter@0.22.4)(web-tree-sitter@0.24.7)(ws@8.22.0)(zod@4.6.6)':
     dependencies:
-      '@blaxel/core': 0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
+      '@blaxel/core': 0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
       '@llamaindex/anthropic': 0.3.27(@llamaindex/core@0.6.23)(@llamaindex/env@0.1.31)
       '@llamaindex/core': 0.6.23
       '@llamaindex/google': 0.3.22(@llamaindex/core@0.6.23)(@llamaindex/env@0.1.31)(@modelcontextprotocol/sdk@1.32.1(zod@4.6.6))
@@ -2107,14 +2107,14 @@ snapshots:
       - ws
       - zod
 
-  '@blaxel/telemetry@0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(zod@4.6.6)':
+  '@blaxel/telemetry@0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))(zod@4.6.6)':
     dependencies:
       '@ai-sdk/anthropic': 2.0.109(zod@4.6.6)
       '@ai-sdk/cerebras': 1.0.63(zod@4.6.6)
       '@ai-sdk/google': 2.0.102(zod@4.6.6)
       '@ai-sdk/groq': 2.0.57(zod@4.6.6)
       '@ai-sdk/openai': 2.0.133(zod@4.6.6)
-      '@blaxel/core': 0.3.51(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
+      '@blaxel/core': 0.3.52(@hey-api/openapi-ts@0.99.0(typescript@5.9.3))
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.200.0
       '@opentelemetry/exporter-logs-otlp-http': 0.200.0(@opentelemetry/api@1.9.1)
